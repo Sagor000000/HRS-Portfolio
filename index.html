@@ -279,7 +279,7 @@ mark{background:none;color:inherit;background-image:linear-gradient(var(--orange
   function count(el){var t=+el.dataset.n,s=el.dataset.s||'',st=null;if(reduce){el.textContent=t+s;return}
     (function f(ts){st=st||ts;var p=Math.min((ts-st)/1500,1);el.textContent=Math.round(t*(1-Math.pow(1-p,3)))+(p===1?s:'');if(p<1)requestAnimationFrame(f)})(performance.now())}
   // typing
-  var roles=['Backend dev.','AI researcher.','Founder of couai.'],te=document.getElementById('type'),ri=0,ci=0,del=false;
+  var roles=['Backend dev.','AI researcher.','Founder of CouAI.'],te=document.getElementById('type'),ri=0,ci=0,del=false;
   if(reduce){te.textContent=roles.join(' ')}else{(function tick(){var w=roles[ri];ci+=del?-1:1;te.textContent=w.slice(0,ci);var d=del?30:70;
     if(!del&&ci===w.length){del=true;d=1400}else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;d=300}setTimeout(tick,d)})()}
   // drag-to-scroll rail
